@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-11-27T13:21:31.703Z",
+ "syncedAt": "2026-12-04T13:51:27.392Z",
  "source": "https://kdr-api.mrpips.gov.pl",
  "center": {
   "lat": 51.10998046,
@@ -12421,156 +12421,6 @@
    "since": "2020-04-26"
   },
   {
-   "id": "11153304",
-   "entityId": "304425",
-   "name": "Deichmann-Obuwie Sp.  z o.o.",
-   "entityName": "Deichmann-Obuwie Sp. z o.o.",
-   "logoId": "1311345",
-   "categories": [
-    {
-     "name": "Odzież i obuwie",
-     "subcategories": [
-      "Dla dorosłych",
-      "Dla dzieci"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Legnicka 58",
-    "postalCode": "54-204",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.11862,
-    "lng": 16.9883
-   },
-   "phone": "800200202",
-   "email": "CUSTOMER-SERVICE-DOP@DEICHMANN.COM",
-   "website": "https://www.deichmann.com",
-   "discounts": [
-    {
-     "text": "1).10% rabatu na nieprzecenione obuwie dziecięce i plecaki dziecięce (obuwie dziecięce w sieci Deichmann standardowo jest do rozmiaru 35). W części sklepu, gdzie znajduje się obuwie dziecięce znajduje się również część z obuwiem młodzieżowym do rozmiaru 41. Wszystkie modele z działu dziecięcego i młodzieżowego są objęte rabatem 10%.\r 2). 10% rabatu na markowe obuwie sportowe dla całej rodziny (marki Adidas, Nike, Puma, Reebok, Fila bez względu na rozmiar obuwia). Pozostałe obuwie znajdujące się bezpośrednio w dziale damskim (rozmiar 36-44) i męskim (rozmiar 40-48) nie jest objęte rabatem.",
-     "from": "2018-06-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    },
-    {
-     "text": "1) 10% rabatu na wszystkie modele z działu dziecięcego i młodzieżowego w sklepie internetowym. \r Posiadacz KDR chcący skorzystać z rabatu w sklepie internetowym będzie musiał skontaktować się mailowo z infolinią firmy Deichmann w celu podania nr karty. Po zweryfikowaniu ważności karty klient otrzyma jednorazowy kod, który obniży wartość wyżej wymienionych kategorii produktów o 10%.",
-     "from": "2018-06-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2018-05-31"
-  },
-  {
-   "id": "11153331",
-   "entityId": "304425",
-   "name": "Deichmann-Obuwie Sp.  z o.o.",
-   "entityName": "Deichmann-Obuwie Sp. z o.o.",
-   "logoId": "1311372",
-   "categories": [
-    {
-     "name": "Odzież i obuwie",
-     "subcategories": [
-      "Dla dorosłych",
-      "Dla dzieci"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Czekoladowa 9",
-    "postalCode": "55-040",
-    "city": "Bielany Wrocławskie",
-    "district": "wrocławski"
-   },
-   "location": {
-    "lat": 51.04848,
-    "lng": 16.96265
-   },
-   "phone": "800200202",
-   "email": "CUSTOMER-SERVICE-DOP@DEICHMANN.COM",
-   "website": "https://www.deichmann.com",
-   "discounts": [
-    {
-     "text": "1).10% rabatu na nieprzecenione obuwie dziecięce i plecaki dziecięce (obuwie dziecięce w sieci Deichmann standardowo jest do rozmiaru 35). W części sklepu, gdzie znajduje się obuwie dziecięce znajduje się również część z obuwiem młodzieżowym do rozmiaru 41. Wszystkie modele z działu dziecięcego i młodzieżowego są objęte rabatem 10%.\r 2). 10% rabatu na markowe obuwie sportowe dla całej rodziny (marki Adidas, Nike, Puma, Reebok, Fila bez względu na rozmiar obuwia). Pozostałe obuwie znajdujące się bezpośrednio w dziale damskim (rozmiar 36-44) i męskim (rozmiar 40-48) nie jest objęte rabatem.",
-     "from": "2018-06-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    },
-    {
-     "text": "1) 10% rabatu na wszystkie modele z działu dziecięcego i młodzieżowego w sklepie internetowym. \r Posiadacz KDR chcący skorzystać z rabatu w sklepie internetowym będzie musiał skontaktować się mailowo z infolinią firmy Deichmann w celu podania nr karty. Po zweryfikowaniu ważności karty klient otrzyma jednorazowy kod, który obniży wartość wyżej wymienionych kategorii produktów o 10%.",
-     "from": "2018-06-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2018-05-31"
-  },
-  {
-   "id": "11153356",
-   "entityId": "304425",
-   "name": "Deichmann-Obuwie Sp.  z o.o.",
-   "entityName": "Deichmann-Obuwie Sp. z o.o.",
-   "logoId": "1311397",
-   "categories": [
-    {
-     "name": "Odzież i obuwie",
-     "subcategories": [
-      "Dla dorosłych",
-      "Dla dzieci"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Sucha 1",
-    "postalCode": "50-086",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.09728,
-    "lng": 17.03401
-   },
-   "phone": "800200202",
-   "email": "CUSTOMER-SERVICE-DOP@DEICHMANN.COM",
-   "website": "https://www.deichmann.com",
-   "discounts": [
-    {
-     "text": "1).10% rabatu na nieprzecenione obuwie dziecięce i plecaki dziecięce (obuwie dziecięce w sieci Deichmann standardowo jest do rozmiaru 35). W części sklepu, gdzie znajduje się obuwie dziecięce znajduje się również część z obuwiem młodzieżowym do rozmiaru 41. Wszystkie modele z działu dziecięcego i młodzieżowego są objęte rabatem 10%.\r 2). 10% rabatu na markowe obuwie sportowe dla całej rodziny (marki Adidas, Nike, Puma, Reebok, Fila bez względu na rozmiar obuwia). Pozostałe obuwie znajdujące się bezpośrednio w dziale damskim (rozmiar 36-44) i męskim (rozmiar 40-48) nie jest objęte rabatem.",
-     "from": "2018-06-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    },
-    {
-     "text": "1) 10% rabatu na wszystkie modele z działu dziecięcego i młodzieżowego w sklepie internetowym. \r Posiadacz KDR chcący skorzystać z rabatu w sklepie internetowym będzie musiał skontaktować się mailowo z infolinią firmy Deichmann w celu podania nr karty. Po zweryfikowaniu ważności karty klient otrzyma jednorazowy kod, który obniży wartość wyżej wymienionych kategorii produktów o 10%.",
-     "from": "2018-06-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2018-05-31"
-  },
-  {
    "id": "11153170",
    "entityId": "304425",
    "name": "Deichmann-Obuwie Sp.  z o.o.",
@@ -12794,6 +12644,156 @@
    "location": {
     "lat": 51.14053,
     "lng": 17.08687
+   },
+   "phone": "800200202",
+   "email": "CUSTOMER-SERVICE-DOP@DEICHMANN.COM",
+   "website": "https://www.deichmann.com",
+   "discounts": [
+    {
+     "text": "1).10% rabatu na nieprzecenione obuwie dziecięce i plecaki dziecięce (obuwie dziecięce w sieci Deichmann standardowo jest do rozmiaru 35). W części sklepu, gdzie znajduje się obuwie dziecięce znajduje się również część z obuwiem młodzieżowym do rozmiaru 41. Wszystkie modele z działu dziecięcego i młodzieżowego są objęte rabatem 10%.\r 2). 10% rabatu na markowe obuwie sportowe dla całej rodziny (marki Adidas, Nike, Puma, Reebok, Fila bez względu na rozmiar obuwia). Pozostałe obuwie znajdujące się bezpośrednio w dziale damskim (rozmiar 36-44) i męskim (rozmiar 40-48) nie jest objęte rabatem.",
+     "from": "2018-06-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    },
+    {
+     "text": "1) 10% rabatu na wszystkie modele z działu dziecięcego i młodzieżowego w sklepie internetowym. \r Posiadacz KDR chcący skorzystać z rabatu w sklepie internetowym będzie musiał skontaktować się mailowo z infolinią firmy Deichmann w celu podania nr karty. Po zweryfikowaniu ważności karty klient otrzyma jednorazowy kod, który obniży wartość wyżej wymienionych kategorii produktów o 10%.",
+     "from": "2018-06-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2018-05-31"
+  },
+  {
+   "id": "11153304",
+   "entityId": "304425",
+   "name": "Deichmann-Obuwie Sp.  z o.o.",
+   "entityName": "Deichmann-Obuwie Sp. z o.o.",
+   "logoId": "1311345",
+   "categories": [
+    {
+     "name": "Odzież i obuwie",
+     "subcategories": [
+      "Dla dorosłych",
+      "Dla dzieci"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Legnicka 58",
+    "postalCode": "54-204",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.11862,
+    "lng": 16.9883
+   },
+   "phone": "800200202",
+   "email": "CUSTOMER-SERVICE-DOP@DEICHMANN.COM",
+   "website": "https://www.deichmann.com",
+   "discounts": [
+    {
+     "text": "1).10% rabatu na nieprzecenione obuwie dziecięce i plecaki dziecięce (obuwie dziecięce w sieci Deichmann standardowo jest do rozmiaru 35). W części sklepu, gdzie znajduje się obuwie dziecięce znajduje się również część z obuwiem młodzieżowym do rozmiaru 41. Wszystkie modele z działu dziecięcego i młodzieżowego są objęte rabatem 10%.\r 2). 10% rabatu na markowe obuwie sportowe dla całej rodziny (marki Adidas, Nike, Puma, Reebok, Fila bez względu na rozmiar obuwia). Pozostałe obuwie znajdujące się bezpośrednio w dziale damskim (rozmiar 36-44) i męskim (rozmiar 40-48) nie jest objęte rabatem.",
+     "from": "2018-06-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    },
+    {
+     "text": "1) 10% rabatu na wszystkie modele z działu dziecięcego i młodzieżowego w sklepie internetowym. \r Posiadacz KDR chcący skorzystać z rabatu w sklepie internetowym będzie musiał skontaktować się mailowo z infolinią firmy Deichmann w celu podania nr karty. Po zweryfikowaniu ważności karty klient otrzyma jednorazowy kod, który obniży wartość wyżej wymienionych kategorii produktów o 10%.",
+     "from": "2018-06-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2018-05-31"
+  },
+  {
+   "id": "11153331",
+   "entityId": "304425",
+   "name": "Deichmann-Obuwie Sp.  z o.o.",
+   "entityName": "Deichmann-Obuwie Sp. z o.o.",
+   "logoId": "1311372",
+   "categories": [
+    {
+     "name": "Odzież i obuwie",
+     "subcategories": [
+      "Dla dorosłych",
+      "Dla dzieci"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Czekoladowa 9",
+    "postalCode": "55-040",
+    "city": "Bielany Wrocławskie",
+    "district": "wrocławski"
+   },
+   "location": {
+    "lat": 51.04848,
+    "lng": 16.96265
+   },
+   "phone": "800200202",
+   "email": "CUSTOMER-SERVICE-DOP@DEICHMANN.COM",
+   "website": "https://www.deichmann.com",
+   "discounts": [
+    {
+     "text": "1).10% rabatu na nieprzecenione obuwie dziecięce i plecaki dziecięce (obuwie dziecięce w sieci Deichmann standardowo jest do rozmiaru 35). W części sklepu, gdzie znajduje się obuwie dziecięce znajduje się również część z obuwiem młodzieżowym do rozmiaru 41. Wszystkie modele z działu dziecięcego i młodzieżowego są objęte rabatem 10%.\r 2). 10% rabatu na markowe obuwie sportowe dla całej rodziny (marki Adidas, Nike, Puma, Reebok, Fila bez względu na rozmiar obuwia). Pozostałe obuwie znajdujące się bezpośrednio w dziale damskim (rozmiar 36-44) i męskim (rozmiar 40-48) nie jest objęte rabatem.",
+     "from": "2018-06-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    },
+    {
+     "text": "1) 10% rabatu na wszystkie modele z działu dziecięcego i młodzieżowego w sklepie internetowym. \r Posiadacz KDR chcący skorzystać z rabatu w sklepie internetowym będzie musiał skontaktować się mailowo z infolinią firmy Deichmann w celu podania nr karty. Po zweryfikowaniu ważności karty klient otrzyma jednorazowy kod, który obniży wartość wyżej wymienionych kategorii produktów o 10%.",
+     "from": "2018-06-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2018-05-31"
+  },
+  {
+   "id": "11153356",
+   "entityId": "304425",
+   "name": "Deichmann-Obuwie Sp.  z o.o.",
+   "entityName": "Deichmann-Obuwie Sp. z o.o.",
+   "logoId": "1311397",
+   "categories": [
+    {
+     "name": "Odzież i obuwie",
+     "subcategories": [
+      "Dla dorosłych",
+      "Dla dzieci"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Sucha 1",
+    "postalCode": "50-086",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.09728,
+    "lng": 17.03401
    },
    "phone": "800200202",
    "email": "CUSTOMER-SERVICE-DOP@DEICHMANN.COM",
@@ -13281,6 +13281,90 @@
     "value": 10
    },
    "since": "2026-02-24"
+  },
+  {
+   "id": "11349354",
+   "entityId": "322803",
+   "name": "Dietetyk Radosław Bernat",
+   "entityName": "Dietetyk Radosław Bernat",
+   "logoId": "1490282",
+   "categories": [
+    {
+     "name": "Zdrowie",
+     "subcategories": [
+      "Usługi medyczne"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Zakrzowska 19a",
+    "postalCode": "51-318",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.150936,
+    "lng": 17.116326
+   },
+   "phone": "504 428 093",
+   "email": "radekbernat@4slim.pl",
+   "website": "https://www.4slim.pl/",
+   "discounts": [
+    {
+     "text": "15% rabatu na wszystkie usługi / pakiety z oferty partnera w tym konsultacje dietetyczne i  jadłospisy, oraz zestawy ćwiczeń (ulga nie lączy się z innymi promocjami)",
+     "from": "2026-11-19",
+     "to": null,
+     "kind": "percent",
+     "value": 15
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 15
+   },
+   "since": "2026-11-18"
+  },
+  {
+   "id": "11349355",
+   "entityId": "322804",
+   "name": "Dietetyk Online - Radosław Bernat",
+   "entityName": "DIETETYK RADOSŁAW BERNAT (online)",
+   "logoId": "1490283",
+   "categories": [
+    {
+     "name": "Usługi na odległość",
+     "subcategories": [
+      "Sklepy internetowe"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Zakrzowska 19a",
+    "postalCode": "51-318",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.150936,
+    "lng": 17.116326
+   },
+   "phone": "504 428 093",
+   "email": "radekbernat@4slim.pl",
+   "website": "https://www.4slim.pl/dietetyk-online.html",
+   "discounts": [
+    {
+     "text": "15% zniżki na uslugi dietetyka/ wizyty dietetyczne online\ndostępne przez platformę znany lekarz\nhttps://www.znanylekarz.pl/profil/radoslaw-bernat\noraz bezpośrednio przez media partnera i stronę\nhttps://www.4slim.pl/dietetyk-online.html\n*zniżka nie łączy się z innymi promocjami i upustami Partnera",
+     "from": "2026-11-19",
+     "to": null,
+     "kind": "percent",
+     "value": 15
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 15
+   },
+   "since": "2026-11-18"
   },
   {
    "id": "11049986",
@@ -17819,48 +17903,6 @@
    "since": "2025-03-05"
   },
   {
-   "id": "5476974",
-   "entityId": "149590",
-   "name": "Firma Słomiński od 1904 s.c. Z.Słomińska- Fabiś, D.Słomiński-Fabiś, R.Olech",
-   "entityName": "Firma Słomiński od 1904 Spółka Cywilna Zdzisława Słomińska-Fabiś, Dominik Słomiński-Fabiś, Ryszard Olech",
-   "logoId": "443917",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "ul. Sielska 3-9A",
-    "postalCode": "50-144",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.141909,
-    "lng": 16.958797
-   },
-   "phone": "691-401-940",
-   "email": "gracyanslominski@gmail.com",
-   "website": "https://www.slominski.bt.pl",
-   "discounts": [
-    {
-     "text": "Rabat w wysokości 7% na zakup towarów w sklepie firmowym",
-     "from": "2015-06-09",
-     "to": null,
-     "kind": "percent",
-     "value": 7
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 7
-   },
-   "since": "2015-06-09"
-  },
-  {
    "id": "5467869",
    "entityId": "149590",
    "name": "Firma Słomiński od 1904 s.c. Z.Słomińska- Fabiś, D.Słomiński-Fabiś, R.Olech",
@@ -17927,6 +17969,48 @@
     "lng": 16.9991
    },
    "phone": "71/ 780-48-72",
+   "email": "gracyanslominski@gmail.com",
+   "website": "https://www.slominski.bt.pl",
+   "discounts": [
+    {
+     "text": "Rabat w wysokości 7% na zakup towarów w sklepie firmowym",
+     "from": "2015-06-09",
+     "to": null,
+     "kind": "percent",
+     "value": 7
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 7
+   },
+   "since": "2015-06-09"
+  },
+  {
+   "id": "5476974",
+   "entityId": "149590",
+   "name": "Firma Słomiński od 1904 s.c. Z.Słomińska- Fabiś, D.Słomiński-Fabiś, R.Olech",
+   "entityName": "Firma Słomiński od 1904 Spółka Cywilna Zdzisława Słomińska-Fabiś, Dominik Słomiński-Fabiś, Ryszard Olech",
+   "logoId": "443917",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "ul. Sielska 3-9A",
+    "postalCode": "50-144",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.141909,
+    "lng": 16.958797
+   },
+   "phone": "691-401-940",
    "email": "gracyanslominski@gmail.com",
    "website": "https://www.slominski.bt.pl",
    "discounts": [
@@ -20470,6 +20554,55 @@
     "value": 5
    },
    "since": "2026-07-19"
+  },
+  {
+   "id": "11349458",
+   "entityId": "322842",
+   "name": "Zagroda wiejska - Organizacja urodzin na terenie zagrody",
+   "entityName": "Helena Jurkiewicz",
+   "logoId": "1490322",
+   "categories": [
+    {
+     "name": "Sport, Rekreacja, Turystyka",
+     "subcategories": [
+      "Ośrodki sportu i rekreacji"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Jarnołtowska 75",
+    "postalCode": "54-530",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.122563,
+    "lng": 16.840369
+   },
+   "phone": "502 464 775",
+   "email": "zagrodawiejska.wrocek@wp.pl",
+   "website": "https://www.facebook.com/p/Zagroda-wiejska-100082467564736/",
+   "discounts": [
+    {
+     "text": "100% rabatu na wejście do zagrody do 16 roku zycia.",
+     "from": "2026-11-23",
+     "to": null,
+     "kind": "free",
+     "value": 100
+    },
+    {
+     "text": "5% rabatu na ogranizacje urodzin dziecka",
+     "from": "2026-11-23",
+     "to": null,
+     "kind": "percent",
+     "value": 5
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 5
+   },
+   "since": "2026-11-22"
   },
   {
    "id": "11314767",
@@ -32683,48 +32816,6 @@
    "since": "2016-09-07"
   },
   {
-   "id": "11189687",
-   "entityId": "306112",
-   "name": "Salon Orange",
-   "entityName": "Orange Polska S.A.",
-   "logoId": "1345207",
-   "categories": [
-    {
-     "name": "Łączność",
-     "subcategories": [
-      "Telekomunikacja"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Kazimierza Wielkiego 19/23",
-    "postalCode": "50-077",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.10958,
-    "lng": 17.02628
-   },
-   "phone": "801234567",
-   "email": null,
-   "website": "https://WWW.ORANGE.PL",
-   "discounts": [
-    {
-     "text": "Rabat 25 zł/mies. na abonament na każdą 4 i 5 kartę SIM w Planie Mobilnym - szczegóły oferty na stronie https://www.orange.pl/lp/karta-duzej-rodziny. Oferta : Plan Mobilny 45 – 45 zł/mies. pierwsza karta SIM, 25 zł/mies. - 2 i 3 karta SIM, 0 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM – 7 GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 19zł/mies. Plan Mobilny 55 – 55 zł/mies. pierwsza karta SIM, 35 zł/mies. - 2 i 3 karta SIM, 10 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM - bez limitu GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 29zł/mies. Plan Mobilny 75 – 75 zł/mies. pierwsza karta SIM, 55 zł/mies.- 2 i 3 karta SIM, 20 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM - bez limitu GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 45zł/mies.",
-     "from": "2016-09-08",
-     "to": null,
-     "kind": "amount",
-     "value": 25
-    }
-   ],
-   "bestDiscount": {
-    "kind": "amount",
-    "value": 25
-   },
-   "since": "2016-09-07"
-  },
-  {
    "id": "11190096",
    "entityId": "306112",
    "name": "Salon Orange",
@@ -32789,6 +32880,48 @@
    "location": {
     "lat": 51.11051,
     "lng": 17.04128
+   },
+   "phone": "801234567",
+   "email": null,
+   "website": "https://WWW.ORANGE.PL",
+   "discounts": [
+    {
+     "text": "Rabat 25 zł/mies. na abonament na każdą 4 i 5 kartę SIM w Planie Mobilnym - szczegóły oferty na stronie https://www.orange.pl/lp/karta-duzej-rodziny. Oferta : Plan Mobilny 45 – 45 zł/mies. pierwsza karta SIM, 25 zł/mies. - 2 i 3 karta SIM, 0 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM – 7 GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 19zł/mies. Plan Mobilny 55 – 55 zł/mies. pierwsza karta SIM, 35 zł/mies. - 2 i 3 karta SIM, 10 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM - bez limitu GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 29zł/mies. Plan Mobilny 75 – 75 zł/mies. pierwsza karta SIM, 55 zł/mies.- 2 i 3 karta SIM, 20 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM - bez limitu GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 45zł/mies.",
+     "from": "2016-09-08",
+     "to": null,
+     "kind": "amount",
+     "value": 25
+    }
+   ],
+   "bestDiscount": {
+    "kind": "amount",
+    "value": 25
+   },
+   "since": "2016-09-07"
+  },
+  {
+   "id": "11189687",
+   "entityId": "306112",
+   "name": "Salon Orange",
+   "entityName": "Orange Polska S.A.",
+   "logoId": "1345207",
+   "categories": [
+    {
+     "name": "Łączność",
+     "subcategories": [
+      "Telekomunikacja"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Kazimierza Wielkiego 19/23",
+    "postalCode": "50-077",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.10958,
+    "lng": 17.02628
    },
    "phone": "801234567",
    "email": null,
@@ -36449,510 +36582,6 @@
    "since": "2018-01-11"
   },
   {
-   "id": "11254133",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402060",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Ślężna 88A",
-    "postalCode": "53-301",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.08325,
-    "lng": 17.02534
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11254234",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402161",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Żmigrodzka 116",
-    "postalCode": "51-118",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.14653,
-    "lng": 17.02919
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11254251",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402178",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "C. Skłodowskiej 14",
-    "postalCode": "50-381",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.1122,
-    "lng": 17.05862
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11254253",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402180",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Szybowcowa 27",
-    "postalCode": "54-130",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.12976,
-    "lng": 16.96629
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11254278",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402205",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Swojczycka 45",
-    "postalCode": "51-501",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.11392,
-    "lng": 17.11744
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11254280",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402207",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Rawicka 2",
-    "postalCode": "54-041",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.14438,
-    "lng": 16.88209
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11254894",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402821",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Ślężna 129A",
-    "postalCode": "53-301",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.08437,
-    "lng": 17.02457
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11255293",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1403220",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Maślicka 218",
-    "postalCode": "54-104",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.15767,
-    "lng": 16.92229
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
    "id": "11254327",
    "entityId": "310231",
    "name": "ORLEN - Wrocław",
@@ -37731,6 +37360,510 @@
    "location": {
     "lat": 51.14936,
     "lng": 17.02983
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254133",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402060",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Ślężna 88A",
+    "postalCode": "53-301",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.08325,
+    "lng": 17.02534
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254234",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402161",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Żmigrodzka 116",
+    "postalCode": "51-118",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.14653,
+    "lng": 17.02919
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254251",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402178",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "C. Skłodowskiej 14",
+    "postalCode": "50-381",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.1122,
+    "lng": 17.05862
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254253",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402180",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Szybowcowa 27",
+    "postalCode": "54-130",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.12976,
+    "lng": 16.96629
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254278",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402205",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Swojczycka 45",
+    "postalCode": "51-501",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.11392,
+    "lng": 17.11744
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254280",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402207",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Rawicka 2",
+    "postalCode": "54-041",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.14438,
+    "lng": 16.88209
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254894",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402821",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Ślężna 129A",
+    "postalCode": "53-301",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.08437,
+    "lng": 17.02457
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11255293",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1403220",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Maślicka 218",
+    "postalCode": "54-104",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.15767,
+    "lng": 16.92229
    },
    "phone": "801167536",
    "email": null,
@@ -40080,6 +40213,48 @@
    "since": "2026-10-06"
   },
   {
+   "id": "11349445",
+   "entityId": "322810",
+   "name": "Psycholog , Psychoterapeuta Sylwia Kardacz",
+   "entityName": "Psycholog Sylwia Kardacz",
+   "logoId": null,
+   "categories": [
+    {
+     "name": "Zdrowie",
+     "subcategories": [
+      "Usługi medyczne"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Potokowa 54",
+    "postalCode": "54-105",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.160298,
+    "lng": 16.941728
+   },
+   "phone": "698396246",
+   "email": "kardacz.sylwia@gmail.com",
+   "website": null,
+   "discounts": [
+    {
+     "text": "5% zniżki na wstępne konsultacje psychologiczne oraz regularne sesje psychoterapii indywidualnej osób dorosłych",
+     "from": "2026-11-26",
+     "to": null,
+     "kind": "percent",
+     "value": 5
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 5
+   },
+   "since": "2026-11-25"
+  },
+  {
    "id": "11044094",
    "entityId": "298791",
    "name": "PTN Agnieszka Rosa - Poradnia Terapeutyczna Zatoka",
@@ -42341,48 +42516,6 @@
     "value": 9
    },
    "since": "2019-07-31"
-  },
-  {
-   "id": "11280365",
-   "entityId": "315183",
-   "name": "SypialniaPlus",
-   "entityName": "Senpuro Home and Garden Sp. z o.o",
-   "logoId": "1426353",
-   "categories": [
-    {
-     "name": "Mieszkanie",
-     "subcategories": [
-      "Wyposażenie"
-     ]
-    }
-   ],
-   "address": {
-    "street": "al. Aleksandra Brücknera  32/34",
-    "postalCode": "51-410",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.135734,
-    "lng": 17.079274
-   },
-   "phone": ".",
-   "email": null,
-   "website": "https://www.sypialniaplus.pl",
-   "discounts": [
-    {
-     "text": "5% zniżki na cały asortyment dostępny w salonie, zniżka łączy się z innymi promocjami.\n*zniżka dostępna jest po okazaniu ważnej karty KDR i dokumentu potwierdzającego tożsamość",
-     "from": "2024-05-31",
-     "to": null,
-     "kind": "percent",
-     "value": 5
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 5
-   },
-   "since": "2024-06-16"
   },
   {
    "id": "11317758",
@@ -45066,300 +45199,6 @@
    "since": "2017-07-31"
   },
   {
-   "id": "11327680",
-   "entityId": "321045",
-   "name": "Stokrotka Sp. Z o.o.",
-   "entityName": "Stokrotka Sp. Z o.o.",
-   "logoId": "1470576",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Dzielna 7A",
-    "postalCode": "54-152",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.13782,
-    "lng": 16.97143
-   },
-   "phone": "81 8889200",
-   "email": "STOKROTKA@STOKROTKA.PL",
-   "website": "https://www.stokrotka.pl",
-   "discounts": [
-    {
-     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
-     "from": "2026-05-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2026-04-30"
-  },
-  {
-   "id": "11327718",
-   "entityId": "321045",
-   "name": "Stokrotka Sp. Z o.o.",
-   "entityName": "Stokrotka Sp. Z o.o.",
-   "logoId": "1470614",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Żernicka 210",
-    "postalCode": "54-510",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.12306,
-    "lng": 16.92517
-   },
-   "phone": "81 8889200",
-   "email": "STOKROTKA@STOKROTKA.PL",
-   "website": "https://www.stokrotka.pl",
-   "discounts": [
-    {
-     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
-     "from": "2026-05-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2026-04-30"
-  },
-  {
-   "id": "11328044",
-   "entityId": "321045",
-   "name": "Stokrotka Sp. Z o.o.",
-   "entityName": "Stokrotka Sp. Z o.o.",
-   "logoId": "1470941",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Kiełczowska 70",
-    "postalCode": "51-315",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.14607,
-    "lng": 17.13552
-   },
-   "phone": "81 8889200",
-   "email": "STOKROTKA@STOKROTKA.PL",
-   "website": "https://www.stokrotka.pl",
-   "discounts": [
-    {
-     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
-     "from": "2026-05-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2026-04-30"
-  },
-  {
-   "id": "11328267",
-   "entityId": "321045",
-   "name": "Stokrotka Sp. Z o.o.",
-   "entityName": "Stokrotka Sp. Z o.o.",
-   "logoId": "1471164",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Maślicka 216",
-    "postalCode": "54-104",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.15777,
-    "lng": 16.92103
-   },
-   "phone": "81 8889200",
-   "email": "STOKROTKA@STOKROTKA.PL",
-   "website": "https://www.stokrotka.pl",
-   "discounts": [
-    {
-     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
-     "from": "2026-05-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2026-04-30"
-  },
-  {
-   "id": "11328356",
-   "entityId": "321045",
-   "name": "Stokrotka Sp. Z o.o.",
-   "entityName": "Stokrotka Sp. Z o.o.",
-   "logoId": "1471253",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Sielska 3",
-    "postalCode": "54-144",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.13991,
-    "lng": 16.96201
-   },
-   "phone": "81 8889200",
-   "email": "STOKROTKA@STOKROTKA.PL",
-   "website": "https://www.stokrotka.pl",
-   "discounts": [
-    {
-     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
-     "from": "2026-05-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2026-04-30"
-  },
-  {
-   "id": "11327301",
-   "entityId": "321045",
-   "name": "Stokrotka Sp. Z o.o.",
-   "entityName": "Stokrotka Sp. Z o.o.",
-   "logoId": "1470197",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Wapienna 35",
-    "postalCode": "50-518",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.08746,
-    "lng": 17.04211
-   },
-   "phone": "81 8889200",
-   "email": "STOKROTKA@STOKROTKA.PL",
-   "website": "https://www.stokrotka.pl",
-   "discounts": [
-    {
-     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
-     "from": "2026-05-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2026-04-30"
-  },
-  {
-   "id": "11329047",
-   "entityId": "321045",
-   "name": "Stokrotka Sp. Z o.o.",
-   "entityName": "Stokrotka Sp. Z o.o.",
-   "logoId": "1471944",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Kiełczowska 70",
-    "postalCode": "51-315",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.14607,
-    "lng": 17.13552
-   },
-   "phone": "81 8889200",
-   "email": "STOKROTKA@STOKROTKA.PL",
-   "website": "https://www.stokrotka.pl",
-   "discounts": [
-    {
-     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
-     "from": "2026-05-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2026-04-30"
-  },
-  {
    "id": "11325170",
    "entityId": "321045",
    "name": "Stokrotka Sp. Z o.o.",
@@ -46012,6 +45851,300 @@
    "location": {
     "lat": 51.09707,
     "lng": 16.951
+   },
+   "phone": "81 8889200",
+   "email": "STOKROTKA@STOKROTKA.PL",
+   "website": "https://www.stokrotka.pl",
+   "discounts": [
+    {
+     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
+     "from": "2026-05-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-04-30"
+  },
+  {
+   "id": "11327680",
+   "entityId": "321045",
+   "name": "Stokrotka Sp. Z o.o.",
+   "entityName": "Stokrotka Sp. Z o.o.",
+   "logoId": "1470576",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Dzielna 7A",
+    "postalCode": "54-152",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.13782,
+    "lng": 16.97143
+   },
+   "phone": "81 8889200",
+   "email": "STOKROTKA@STOKROTKA.PL",
+   "website": "https://www.stokrotka.pl",
+   "discounts": [
+    {
+     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
+     "from": "2026-05-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-04-30"
+  },
+  {
+   "id": "11327718",
+   "entityId": "321045",
+   "name": "Stokrotka Sp. Z o.o.",
+   "entityName": "Stokrotka Sp. Z o.o.",
+   "logoId": "1470614",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Żernicka 210",
+    "postalCode": "54-510",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.12306,
+    "lng": 16.92517
+   },
+   "phone": "81 8889200",
+   "email": "STOKROTKA@STOKROTKA.PL",
+   "website": "https://www.stokrotka.pl",
+   "discounts": [
+    {
+     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
+     "from": "2026-05-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-04-30"
+  },
+  {
+   "id": "11328044",
+   "entityId": "321045",
+   "name": "Stokrotka Sp. Z o.o.",
+   "entityName": "Stokrotka Sp. Z o.o.",
+   "logoId": "1470941",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Kiełczowska 70",
+    "postalCode": "51-315",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.14607,
+    "lng": 17.13552
+   },
+   "phone": "81 8889200",
+   "email": "STOKROTKA@STOKROTKA.PL",
+   "website": "https://www.stokrotka.pl",
+   "discounts": [
+    {
+     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
+     "from": "2026-05-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-04-30"
+  },
+  {
+   "id": "11328267",
+   "entityId": "321045",
+   "name": "Stokrotka Sp. Z o.o.",
+   "entityName": "Stokrotka Sp. Z o.o.",
+   "logoId": "1471164",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Maślicka 216",
+    "postalCode": "54-104",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.15777,
+    "lng": 16.92103
+   },
+   "phone": "81 8889200",
+   "email": "STOKROTKA@STOKROTKA.PL",
+   "website": "https://www.stokrotka.pl",
+   "discounts": [
+    {
+     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
+     "from": "2026-05-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-04-30"
+  },
+  {
+   "id": "11328356",
+   "entityId": "321045",
+   "name": "Stokrotka Sp. Z o.o.",
+   "entityName": "Stokrotka Sp. Z o.o.",
+   "logoId": "1471253",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Sielska 3",
+    "postalCode": "54-144",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.13991,
+    "lng": 16.96201
+   },
+   "phone": "81 8889200",
+   "email": "STOKROTKA@STOKROTKA.PL",
+   "website": "https://www.stokrotka.pl",
+   "discounts": [
+    {
+     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
+     "from": "2026-05-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-04-30"
+  },
+  {
+   "id": "11327301",
+   "entityId": "321045",
+   "name": "Stokrotka Sp. Z o.o.",
+   "entityName": "Stokrotka Sp. Z o.o.",
+   "logoId": "1470197",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Wapienna 35",
+    "postalCode": "50-518",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.08746,
+    "lng": 17.04211
+   },
+   "phone": "81 8889200",
+   "email": "STOKROTKA@STOKROTKA.PL",
+   "website": "https://www.stokrotka.pl",
+   "discounts": [
+    {
+     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
+     "from": "2026-05-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-04-30"
+  },
+  {
+   "id": "11329047",
+   "entityId": "321045",
+   "name": "Stokrotka Sp. Z o.o.",
+   "entityName": "Stokrotka Sp. Z o.o.",
+   "logoId": "1471944",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Kiełczowska 70",
+    "postalCode": "51-315",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.14607,
+    "lng": 17.13552
    },
    "phone": "81 8889200",
    "email": "STOKROTKA@STOKROTKA.PL",
@@ -47968,6 +48101,135 @@
    "since": "2024-05-31"
   },
   {
+   "id": "11349142",
+   "entityId": "322710",
+   "name": "TELEPRALNIA - Pralnia chemiczna",
+   "entityName": "Telepralnia Spółka z Ograniczoną Odpowiedzialnością",
+   "logoId": "1490153",
+   "categories": [
+    {
+     "name": "Usługi",
+     "subcategories": [
+      "Pozostałe",
+      "Sprzątające"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Młodych Techników 2-4",
+    "postalCode": "53-646",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.113283,
+    "lng": 17.011601
+   },
+   "phone": "513-035-806",
+   "email": "biuro@telepralnia.pl",
+   "website": "https://telepralnia.pl",
+   "discounts": [
+    {
+     "text": "15% rabatu na wszystkie usługi w pralni.\nUwaga: Rabat nie łączy się z innymi promocjami i rabatami i nie obowiązuje na czyszczenie dywanów, skór i butów",
+     "from": "2026-11-20",
+     "to": null,
+     "kind": "percent",
+     "value": 15
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 15
+   },
+   "since": "2026-11-19"
+  },
+  {
+   "id": "11349144",
+   "entityId": "322710",
+   "name": "TELEPRALNIA - Pralnia chemiczna",
+   "entityName": "Telepralnia Spółka z Ograniczoną Odpowiedzialnością",
+   "logoId": "1490153",
+   "categories": [
+    {
+     "name": "Usługi",
+     "subcategories": [
+      "Pozostałe",
+      "Sprzątające"
+     ]
+    }
+   ],
+   "address": {
+    "street": "kolejowa 2a",
+    "postalCode": "53-508",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.101326,
+    "lng": 17.023674
+   },
+   "phone": "513-035-802",
+   "email": "biuro@telepralnia.pl",
+   "website": "https://telepralnia.pl",
+   "discounts": [
+    {
+     "text": "15% rabatu na wszystkie usługi w pralni.\nUwaga: Rabat nie łączy się z innymi promocjami i rabatami i nie obowiązuje na czyszczenie dywanów, skór i butów",
+     "from": "2026-11-20",
+     "to": null,
+     "kind": "percent",
+     "value": 15
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 15
+   },
+   "since": "2026-11-19"
+  },
+  {
+   "id": "11349145",
+   "entityId": "322710",
+   "name": "TELEPRALNIA - Pralnia chemiczna",
+   "entityName": "Telepralnia Spółka z Ograniczoną Odpowiedzialnością",
+   "logoId": "1490153",
+   "categories": [
+    {
+     "name": "Usługi",
+     "subcategories": [
+      "Pozostałe",
+      "Sprzątające"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Horbaczewskiego 4-6/C.H. Astra",
+    "postalCode": "54-130",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.126631,
+    "lng": 16.975806
+   },
+   "phone": "505-020-201",
+   "email": "biuro@telepralnia.pl",
+   "website": "https://telepralnia.pl",
+   "discounts": [
+    {
+     "text": "15% rabatu na wszystkie usługi w pralni.\nUwaga: Rabat nie łączy się z innymi promocjami i rabatami i nie obowiązuje na czyszczenie dywanów, skór i butów",
+     "from": "2026-11-20",
+     "to": null,
+     "kind": "percent",
+     "value": 15
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 15
+   },
+   "since": "2026-11-19"
+  },
+  {
    "id": "11172251",
    "entityId": "305011",
    "name": "Pieluszkowy Miś - Sklep internetowy",
@@ -49145,11 +49407,11 @@
    "since": "2026-04-21"
   },
   {
-   "id": "11272723",
-   "entityId": "313983",
-   "name": "Uniwersytet Dolnośląski DSW",
-   "entityName": "Uniwersytet Dolnośląski DSW",
-   "logoId": "1419722",
+   "id": "11349151",
+   "entityId": "322718",
+   "name": "Uniwersytet DSW Ideis Wrocław - Biuro Rekrutacji",
+   "entityName": "Uniwersytet DSW Ideis Wrocław - Biuro Rekrutacji",
+   "logoId": "1490160",
    "categories": [
     {
      "name": "Edukacja",
@@ -49168,72 +49430,79 @@
     "lat": 51.114225,
     "lng": 16.992297
    },
-   "phone": "693 010 162; 539 670 477; 539 670 452",
-   "email": "rekrutacja@dsw.edu.pl",
-   "website": "https://www.dsw.edu.pl",
+   "phone": "+48 539 670 492 +48 539 670 456 +48 694 641 726",
+   "email": "rekrutacja.wroclaw@ideis.pl",
+   "website": "https://www.ideis.pl/wroclaw/",
    "discounts": [
     {
-     "text": "Studia I stopnia – 10% zniżki od ceny\r katalogowej na całość studiów.",
-     "from": "2024-08-09",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    },
-    {
-     "text": "Studia Jednolite Magisterskie:\r 10% zniżki od ceny katalogowej na całość studiów.",
-     "from": "2024-08-09",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    },
-    {
-     "text": "Studia II stopnia –  10%\r zniżki od ceny katalogowej na całość studiów.",
-     "from": "2024-08-09",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    },
-    {
-     "text": "Studia II stopnia ze studiami\r podyplomowymi – 10% zniżki od ceny katalogowej na całość studiów.",
-     "from": "2024-08-09",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    },
-    {
-     "text": "Studia podyplomowe – 18%\r zniżki od ceny katalogowej na całość studiów.",
-     "from": "2024-08-09",
-     "to": null,
-     "kind": "percent",
-     "value": 18
-    },
-    {
-     "text": "Studia MBA/FUMBA/EMBA – 1000\r PLN zniżki od ceny katalogowej na całość studiów.",
-     "from": "2024-08-09",
-     "to": null,
-     "kind": "amount",
-     "value": 1000
-    },
-    {
-     "text": "Zniżki oferowane przez Uczelnię dla osób posiadających aktualną Kartę Dużej Rodziny nie łączą się z innymi promocjami, nie dotyczą studiów ani szkoleń dla grup zamkniętych oraz objętych dofinansowaniem ze środków UE. Zniżki dotyczą zarówno studiów i kursów w trybie stacjonarnym, jak i hybrydowym.",
-     "from": "2024-08-09",
+     "text": "Zniżki nie łączą się z innymi zniżkami.",
+     "from": "2026-12-01",
      "to": null,
      "kind": "other",
      "value": null
     },
     {
-     "text": "100% zniżki w opłacie\r wpisowej na studia I stopnia, studia II stopnia (także II stopnia ze\r studiami podyplomowymi), jednolite studia magisterskie, studia podyplomowe.",
-     "from": "2024-08-09",
+     "text": "10% zniżki od ceny bazowej za Jednolite studia magisterskie, ceny liczonej w 10 ratach lub w przypadku płatności w innym systemie ratalnym – od sumy rat w wybranym systemie ratalnym na każdy rok studiów",
+     "from": "2026-12-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    },
+    {
+     "text": "1000,00 PLN zniżki od ceny katalogowej za Studia Executive MBA, za całość studiów wynikającej z liczby rat. Zniżka dotyczy wyłącznie czesnego płatnego w PLN;",
+     "from": "2026-12-01",
+     "to": null,
+     "kind": "amount",
+     "value": 1000
+    },
+    {
+     "text": "5% zniżki od ceny bazowej za Szkolenie otwarte",
+     "from": "2026-12-01",
+     "to": null,
+     "kind": "percent",
+     "value": 5
+    },
+    {
+     "text": "100% zniżki w opłacie wpisowej na studia I stopnia, studia II stopnia (także II stopnia ze studiami Podyplomowymi), jednolite studia magisterskie, studia podyplomowe.",
+     "from": "2026-12-01",
      "to": null,
      "kind": "free",
      "value": 100
+    },
+    {
+     "text": "10% zniżki od ceny bazowej za Studia II stopnia (także II stopnia ze studiami podyplomowymi), ceny liczonej w 10 ratach lub w przypadku płatności w innym systemie ratalnym – od sumy rat w wybranym systemie ratalnym na każdy rok studiów;",
+     "from": "2026-12-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    },
+    {
+     "text": "1000,00 PLN zniżki od ceny katalogowej za Studia MBA i FUMBA, za całość studiów (ceny liczonej w 1 racie) lub w przypadku płatności w innym systemie ratalnym – od sumy rat w wybranym systemie ratalnym. Zniżka dotyczy wyłącznie czesnego płatnego w PLN",
+     "from": "2026-12-01",
+     "to": null,
+     "kind": "amount",
+     "value": 1000
+    },
+    {
+     "text": "10% zniżki od ceny bazowej za Studia I stopnia (ceny liczonej w 10 ratach) lub w przypadku płatności w innym systemie ratalnym – od sumy rat w wybranym systemie ratalnym na każdy rok studiów",
+     "from": "2026-12-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    },
+    {
+     "text": "20% zniżki od ceny bazowej za Studia podyplomowe w systemie ratalnym przypisanym do danego kierunku studiów podyplomowych na każdy rok studiów",
+     "from": "2026-12-01",
+     "to": null,
+     "kind": "percent",
+     "value": 20
     }
    ],
    "bestDiscount": {
     "kind": "percent",
-    "value": 18
+    "value": 20
    },
-   "since": "2023-12-27"
+   "since": "2026-11-30"
   },
   {
    "id": "11313451",
@@ -50218,6 +50487,104 @@
     "value": 25
    },
    "since": "2025-02-27"
+  },
+  {
+   "id": "11349481",
+   "entityId": "322849",
+   "name": "Akademia Dietetyki - Dietetyk dzieci i dorosłych Anna Olszewska ( Gabinety lekarskie Diamen)",
+   "entityName": "VITALITY AIR EU. Anna Olszewska",
+   "logoId": "1490346",
+   "categories": [
+    {
+     "name": "Zdrowie",
+     "subcategories": [
+      "Usługi medyczne"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Chorwacka 35a",
+    "postalCode": "51-107",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.137494,
+    "lng": 17.026806
+   },
+   "phone": "536 769 142",
+   "email": null,
+   "website": "https://olszewskadietetyk.pl/",
+   "discounts": [
+    {
+     "text": "50zł rabatu na pierwszą konsultacje dietetyczną (ulga nie łączy się z innymi promocjami)",
+     "from": "2026-11-26",
+     "to": null,
+     "kind": "amount",
+     "value": 50
+    },
+    {
+     "text": "10% rabatu an wizyty dietetyczne (ulga nie łączy się z innymi promocjami)",
+     "from": "2026-11-26",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-11-25"
+  },
+  {
+   "id": "11349483",
+   "entityId": "322850",
+   "name": "Akademia Dietetyki ONLINE- Dietetyk dzieci i dorosłych Anna Olszewska",
+   "entityName": "VITALITY AIR EU. Anna Olszewska (online)",
+   "logoId": "1490347",
+   "categories": [
+    {
+     "name": "Usługi na odległość",
+     "subcategories": [
+      "Sklepy internetowe"
+     ]
+    }
+   ],
+   "address": {
+    "street": "ul. Makowa 3a",
+    "postalCode": "55-095",
+    "city": "Mirków",
+    "district": "wrocławski"
+   },
+   "location": {
+    "lat": 51.164318,
+    "lng": 17.166687
+   },
+   "phone": "536 769 142",
+   "email": "anna.olszewska.dietetyk@gmail.com",
+   "website": "https://olszewskadietetyk.pl/",
+   "discounts": [
+    {
+     "text": "10% rabatu na kolejne wizyty online dietetyka - Anna Olszewska\nusluga świadczona za pośrednictwem platformy ZnanyLekarz:\nhttps://www.znanylekarz.pl/profil/anna-olszewska-11#profile-pricing",
+     "from": "2026-11-26",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    },
+    {
+     "text": "50zł rabatu na pierwszą wizytę online dietetyka - Anna Olszewska\nusluga świadczona za pośrednictwem platformy ZnanyLekarz:\nhttps://www.znanylekarz.pl/profil/anna-olszewska-11#profile-pricing",
+     "from": "2026-11-26",
+     "to": null,
+     "kind": "amount",
+     "value": 50
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-11-25"
   },
   {
    "id": "11048545",
