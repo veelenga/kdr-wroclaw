@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-04T13:51:27.392Z",
+ "syncedAt": "2026-12-18T10:13:23.826Z",
  "source": "https://kdr-api.mrpips.gov.pl",
  "center": {
   "lat": 51.10998046,
@@ -32816,6 +32816,48 @@
    "since": "2016-09-07"
   },
   {
+   "id": "11189687",
+   "entityId": "306112",
+   "name": "Salon Orange",
+   "entityName": "Orange Polska S.A.",
+   "logoId": "1345207",
+   "categories": [
+    {
+     "name": "Łączność",
+     "subcategories": [
+      "Telekomunikacja"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Kazimierza Wielkiego 19/23",
+    "postalCode": "50-077",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.10958,
+    "lng": 17.02628
+   },
+   "phone": "801234567",
+   "email": null,
+   "website": "https://WWW.ORANGE.PL",
+   "discounts": [
+    {
+     "text": "Rabat 25 zł/mies. na abonament na każdą 4 i 5 kartę SIM w Planie Mobilnym - szczegóły oferty na stronie https://www.orange.pl/lp/karta-duzej-rodziny. Oferta : Plan Mobilny 45 – 45 zł/mies. pierwsza karta SIM, 25 zł/mies. - 2 i 3 karta SIM, 0 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM – 7 GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 19zł/mies. Plan Mobilny 55 – 55 zł/mies. pierwsza karta SIM, 35 zł/mies. - 2 i 3 karta SIM, 10 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM - bez limitu GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 29zł/mies. Plan Mobilny 75 – 75 zł/mies. pierwsza karta SIM, 55 zł/mies.- 2 i 3 karta SIM, 20 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM - bez limitu GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 45zł/mies.",
+     "from": "2016-09-08",
+     "to": null,
+     "kind": "amount",
+     "value": 25
+    }
+   ],
+   "bestDiscount": {
+    "kind": "amount",
+    "value": 25
+   },
+   "since": "2016-09-07"
+  },
+  {
    "id": "11190096",
    "entityId": "306112",
    "name": "Salon Orange",
@@ -32880,48 +32922,6 @@
    "location": {
     "lat": 51.11051,
     "lng": 17.04128
-   },
-   "phone": "801234567",
-   "email": null,
-   "website": "https://WWW.ORANGE.PL",
-   "discounts": [
-    {
-     "text": "Rabat 25 zł/mies. na abonament na każdą 4 i 5 kartę SIM w Planie Mobilnym - szczegóły oferty na stronie https://www.orange.pl/lp/karta-duzej-rodziny. Oferta : Plan Mobilny 45 – 45 zł/mies. pierwsza karta SIM, 25 zł/mies. - 2 i 3 karta SIM, 0 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM – 7 GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 19zł/mies. Plan Mobilny 55 – 55 zł/mies. pierwsza karta SIM, 35 zł/mies. - 2 i 3 karta SIM, 10 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM - bez limitu GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 29zł/mies. Plan Mobilny 75 – 75 zł/mies. pierwsza karta SIM, 55 zł/mies.- 2 i 3 karta SIM, 20 zł/mies. – 4 i 5 karta SIM. Dla każdej karty SIM - bez limitu GB Internet w telefonie, bez limitu Rozmowy w kraju i w roamingu w UE, bez limitu SMS/MMS w kraju i w roamingu w UE, Dodatkowe 3 GB od 2 karty za łączenie usług w Orange, Cena karty SIM za osobę przy skompletowaniu 5 numerów 45zł/mies.",
-     "from": "2016-09-08",
-     "to": null,
-     "kind": "amount",
-     "value": 25
-    }
-   ],
-   "bestDiscount": {
-    "kind": "amount",
-    "value": 25
-   },
-   "since": "2016-09-07"
-  },
-  {
-   "id": "11189687",
-   "entityId": "306112",
-   "name": "Salon Orange",
-   "entityName": "Orange Polska S.A.",
-   "logoId": "1345207",
-   "categories": [
-    {
-     "name": "Łączność",
-     "subcategories": [
-      "Telekomunikacja"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Kazimierza Wielkiego 19/23",
-    "postalCode": "50-077",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.10958,
-    "lng": 17.02628
    },
    "phone": "801234567",
    "email": null,
@@ -33689,48 +33689,6 @@
    "since": "2017-07-27"
   },
   {
-   "id": "10959529",
-   "entityId": "292434",
-   "name": "Play",
-   "entityName": "P4 Sp. z o.o.",
-   "logoId": "1164026",
-   "categories": [
-    {
-     "name": "Łączność",
-     "subcategories": [
-      "Telekomunikacja"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Graniczna 2a",
-    "postalCode": "56-610",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.106432,
-    "lng": 16.947784
-   },
-   "phone": "790,030,863",
-   "email": "empikwroclaw.gra@sprzedaz.playmobile.pl",
-   "website": "https://www.play.pl",
-   "discounts": [
-    {
-     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
-     "from": "2016-07-07",
-     "to": null,
-     "kind": "amount",
-     "value": 65
-    }
-   ],
-   "bestDiscount": {
-    "kind": "amount",
-    "value": 65
-   },
-   "since": "2016-07-05"
-  },
-  {
    "id": "10959701",
    "entityId": "292434",
    "name": "Play",
@@ -33899,9 +33857,9 @@
    "since": "2016-07-05"
   },
   {
-   "id": "10959202",
+   "id": "10959529",
    "entityId": "292434",
-   "name": "Salon Play",
+   "name": "Play",
    "entityName": "P4 Sp. z o.o.",
    "logoId": "1164026",
    "categories": [
@@ -33913,227 +33871,17 @@
     }
    ],
    "address": {
-    "street": "Horbaczewskiego 4/6",
-    "postalCode": "54-130",
+    "street": "Graniczna 2a",
+    "postalCode": "56-610",
     "city": "Wrocław",
     "district": "Wrocław"
    },
    "location": {
-    "lat": 51.126633,
-    "lng": 16.975691
+    "lat": 51.106432,
+    "lng": 16.947784
    },
-   "phone": "790 030 350 / 71 356 79 68",
-   "email": "wroclaw.hor@sprzedaz.playmobile.pl",
-   "website": "https://www.play.pl",
-   "discounts": [
-    {
-     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
-     "from": "2016-07-07",
-     "to": null,
-     "kind": "amount",
-     "value": 65
-    }
-   ],
-   "bestDiscount": {
-    "kind": "amount",
-    "value": 65
-   },
-   "since": "2016-07-05"
-  },
-  {
-   "id": "10959226",
-   "entityId": "292434",
-   "name": "Salon Play",
-   "entityName": "P4 Sp. z o.o.",
-   "logoId": "1164026",
-   "categories": [
-    {
-     "name": "Łączność",
-     "subcategories": [
-      "Telekomunikacja"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Długa 37",
-    "postalCode": "53-633",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.118674,
-    "lng": 17.015377
-   },
-   "phone": "790,030,229",
-   "email": "wroclaw.dlu@sprzedaz.playmobile.pl",
-   "website": "https://www.play.pl",
-   "discounts": [
-    {
-     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
-     "from": "2016-07-07",
-     "to": null,
-     "kind": "amount",
-     "value": 65
-    }
-   ],
-   "bestDiscount": {
-    "kind": "amount",
-    "value": 65
-   },
-   "since": "2016-07-05"
-  },
-  {
-   "id": "10959290",
-   "entityId": "292434",
-   "name": "Salon Play",
-   "entityName": "P4 Sp. z o.o.",
-   "logoId": "1164026",
-   "categories": [
-    {
-     "name": "Łączność",
-     "subcategories": [
-      "Telekomunikacja"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Legnicka 58",
-    "postalCode": "54-204",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.118787,
-    "lng": 16.989183
-   },
-   "phone": "790,032,243",
-   "email": "wroclaw2@viamind.eu",
-   "website": "https://www.play.pl",
-   "discounts": [
-    {
-     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
-     "from": "2016-07-07",
-     "to": null,
-     "kind": "amount",
-     "value": 65
-    }
-   ],
-   "bestDiscount": {
-    "kind": "amount",
-    "value": 65
-   },
-   "since": "2016-07-05"
-  },
-  {
-   "id": "10959308",
-   "entityId": "292434",
-   "name": "Salon Play",
-   "entityName": "P4 Sp. z o.o.",
-   "logoId": "1164026",
-   "categories": [
-    {
-     "name": "Łączność",
-     "subcategories": [
-      "Telekomunikacja"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Powstańców Śląskich 2-4",
-    "postalCode": "53-332",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.09963,
-    "lng": 17.027351
-   },
-   "phone": "790,030,139",
-   "email": "wroclaw.pow@sprzedaz.playmobile.pl",
-   "website": "https://www.play.pl",
-   "discounts": [
-    {
-     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
-     "from": "2016-07-07",
-     "to": null,
-     "kind": "amount",
-     "value": 65
-    }
-   ],
-   "bestDiscount": {
-    "kind": "amount",
-    "value": 65
-   },
-   "since": "2016-07-05"
-  },
-  {
-   "id": "10959390",
-   "entityId": "292434",
-   "name": "Salon Play",
-   "entityName": "P4 Sp. z o.o.",
-   "logoId": "1164026",
-   "categories": [
-    {
-     "name": "Łączność",
-     "subcategories": [
-      "Telekomunikacja"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Hallera 52",
-    "postalCode": "50-984",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.088342,
-    "lng": 16.999094
-   },
-   "phone": "790,030,436",
-   "email": "wroclawhal@sprzedaz.playmobile.pl",
-   "website": "https://www.play.pl",
-   "discounts": [
-    {
-     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
-     "from": "2016-07-07",
-     "to": null,
-     "kind": "amount",
-     "value": 65
-    }
-   ],
-   "bestDiscount": {
-    "kind": "amount",
-    "value": 65
-   },
-   "since": "2016-07-05"
-  },
-  {
-   "id": "10959536",
-   "entityId": "292434",
-   "name": "Salon Play",
-   "entityName": "P4 Sp. z o.o.",
-   "logoId": "1164026",
-   "categories": [
-    {
-     "name": "Łączność",
-     "subcategories": [
-      "Telekomunikacja"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Strzegomska 194",
-    "postalCode": "54-432",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.111673,
-    "lng": 16.961689
-   },
-   "phone": "881,202,031",
-   "email": "wroclaw.str@sprzedaz.playmobile.pl",
+   "phone": "790,030,863",
+   "email": "empikwroclaw.gra@sprzedaz.playmobile.pl",
    "website": "https://www.play.pl",
    "discounts": [
     {
@@ -34613,6 +34361,300 @@
    "since": "2016-07-05"
   },
   {
+   "id": "10959202",
+   "entityId": "292434",
+   "name": "Salon Play",
+   "entityName": "P4 Sp. z o.o.",
+   "logoId": "1164026",
+   "categories": [
+    {
+     "name": "Łączność",
+     "subcategories": [
+      "Telekomunikacja"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Horbaczewskiego 4/6",
+    "postalCode": "54-130",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.126633,
+    "lng": 16.975691
+   },
+   "phone": "790 030 350 / 71 356 79 68",
+   "email": "wroclaw.hor@sprzedaz.playmobile.pl",
+   "website": "https://www.play.pl",
+   "discounts": [
+    {
+     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
+     "from": "2016-07-07",
+     "to": null,
+     "kind": "amount",
+     "value": 65
+    }
+   ],
+   "bestDiscount": {
+    "kind": "amount",
+    "value": 65
+   },
+   "since": "2016-07-05"
+  },
+  {
+   "id": "10959226",
+   "entityId": "292434",
+   "name": "Salon Play",
+   "entityName": "P4 Sp. z o.o.",
+   "logoId": "1164026",
+   "categories": [
+    {
+     "name": "Łączność",
+     "subcategories": [
+      "Telekomunikacja"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Długa 37",
+    "postalCode": "53-633",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.118674,
+    "lng": 17.015377
+   },
+   "phone": "790,030,229",
+   "email": "wroclaw.dlu@sprzedaz.playmobile.pl",
+   "website": "https://www.play.pl",
+   "discounts": [
+    {
+     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
+     "from": "2016-07-07",
+     "to": null,
+     "kind": "amount",
+     "value": 65
+    }
+   ],
+   "bestDiscount": {
+    "kind": "amount",
+    "value": 65
+   },
+   "since": "2016-07-05"
+  },
+  {
+   "id": "10959290",
+   "entityId": "292434",
+   "name": "Salon Play",
+   "entityName": "P4 Sp. z o.o.",
+   "logoId": "1164026",
+   "categories": [
+    {
+     "name": "Łączność",
+     "subcategories": [
+      "Telekomunikacja"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Legnicka 58",
+    "postalCode": "54-204",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.118787,
+    "lng": 16.989183
+   },
+   "phone": "790,032,243",
+   "email": "wroclaw2@viamind.eu",
+   "website": "https://www.play.pl",
+   "discounts": [
+    {
+     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
+     "from": "2016-07-07",
+     "to": null,
+     "kind": "amount",
+     "value": 65
+    }
+   ],
+   "bestDiscount": {
+    "kind": "amount",
+    "value": 65
+   },
+   "since": "2016-07-05"
+  },
+  {
+   "id": "10959308",
+   "entityId": "292434",
+   "name": "Salon Play",
+   "entityName": "P4 Sp. z o.o.",
+   "logoId": "1164026",
+   "categories": [
+    {
+     "name": "Łączność",
+     "subcategories": [
+      "Telekomunikacja"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Powstańców Śląskich 2-4",
+    "postalCode": "53-332",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.09963,
+    "lng": 17.027351
+   },
+   "phone": "790,030,139",
+   "email": "wroclaw.pow@sprzedaz.playmobile.pl",
+   "website": "https://www.play.pl",
+   "discounts": [
+    {
+     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
+     "from": "2016-07-07",
+     "to": null,
+     "kind": "amount",
+     "value": 65
+    }
+   ],
+   "bestDiscount": {
+    "kind": "amount",
+    "value": 65
+   },
+   "since": "2016-07-05"
+  },
+  {
+   "id": "10959390",
+   "entityId": "292434",
+   "name": "Salon Play",
+   "entityName": "P4 Sp. z o.o.",
+   "logoId": "1164026",
+   "categories": [
+    {
+     "name": "Łączność",
+     "subcategories": [
+      "Telekomunikacja"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Hallera 52",
+    "postalCode": "50-984",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.088342,
+    "lng": 16.999094
+   },
+   "phone": "790,030,436",
+   "email": "wroclawhal@sprzedaz.playmobile.pl",
+   "website": "https://www.play.pl",
+   "discounts": [
+    {
+     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
+     "from": "2016-07-07",
+     "to": null,
+     "kind": "amount",
+     "value": 65
+    }
+   ],
+   "bestDiscount": {
+    "kind": "amount",
+    "value": 65
+   },
+   "since": "2016-07-05"
+  },
+  {
+   "id": "10959536",
+   "entityId": "292434",
+   "name": "Salon Play",
+   "entityName": "P4 Sp. z o.o.",
+   "logoId": "1164026",
+   "categories": [
+    {
+     "name": "Łączność",
+     "subcategories": [
+      "Telekomunikacja"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Strzegomska 194",
+    "postalCode": "54-432",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.111673,
+    "lng": 16.961689
+   },
+   "phone": "881,202,031",
+   "email": "wroclaw.str@sprzedaz.playmobile.pl",
+   "website": "https://www.play.pl",
+   "discounts": [
+    {
+     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
+     "from": "2016-07-07",
+     "to": null,
+     "kind": "amount",
+     "value": 65
+    }
+   ],
+   "bestDiscount": {
+    "kind": "amount",
+    "value": 65
+   },
+   "since": "2016-07-05"
+  },
+  {
+   "id": "10959657",
+   "entityId": "292434",
+   "name": "Wyspa",
+   "entityName": "P4 Sp. z o.o.",
+   "logoId": "1164026",
+   "categories": [
+    {
+     "name": "Łączność",
+     "subcategories": [
+      "Telekomunikacja"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Świdnicka 40",
+    "postalCode": "50-950",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.103751,
+    "lng": 17.030933
+   },
+   "phone": "881,303,778",
+   "email": "wroclaw.swid@sprzedaz.playmobile.pl",
+   "website": "https://www.play.pl",
+   "discounts": [
+    {
+     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
+     "from": "2016-07-07",
+     "to": null,
+     "kind": "amount",
+     "value": 65
+    }
+   ],
+   "bestDiscount": {
+    "kind": "amount",
+    "value": 65
+   },
+   "since": "2016-07-05"
+  },
+  {
    "id": "10959350",
    "entityId": "292434",
    "name": "Wyspa",
@@ -34680,48 +34722,6 @@
    },
    "phone": "790,031,788",
    "email": "wroclaw.swi@sprzedaz.playmobile.pl",
-   "website": "https://www.play.pl",
-   "discounts": [
-    {
-     "text": "Partner oferuje zniżkę na następujące taryfy:\r \r - Formuła Rodzina - 65 zł \r Przez 6 miesięcy:\r 30 zł - 1 karta SIM,\r 55 zł - 2 karty SIM,\r 65 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - 0,19 zł\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 10 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r - Formuła Rodzina - 95 zł \r Przez 6 miesięcy:\r 45 zł - 1 karta SIM,\r 75 zł - 2 karty SIM,\r 95 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - 30 GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r \r Formuła Rodzina - 125 zł\r Przez 6 miesięcy:\r 55 zł - 1 karta SIM,\r 95 zł - 2 karty SIM,\r 125 zł - 3-5 kart SIM\r \r Minuty & SMS do PLAY - nielimitowane\r Minuty do wszystkich sieci komórkowych - nielimitowane\r SMS/MMS - nielimitowane\r Minuty na stacjonarne - nielimitowane\r Wspólny Internet - nielimitowane GB\r Internet na karcie do Internetu - nielimitowane GB przez 3 miesiące, potem 10 zł za każde rozpoczęte 10 GB\r Roaming w UE (dla każdej karty do telefonu) - nielimitowane minuty/SMS/MMS + 500 MB przez 30 dni na całą umowę",
-     "from": "2016-07-07",
-     "to": null,
-     "kind": "amount",
-     "value": 65
-    }
-   ],
-   "bestDiscount": {
-    "kind": "amount",
-    "value": 65
-   },
-   "since": "2016-07-05"
-  },
-  {
-   "id": "10959657",
-   "entityId": "292434",
-   "name": "Wyspa",
-   "entityName": "P4 Sp. z o.o.",
-   "logoId": "1164026",
-   "categories": [
-    {
-     "name": "Łączność",
-     "subcategories": [
-      "Telekomunikacja"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Świdnicka 40",
-    "postalCode": "50-950",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.103751,
-    "lng": 17.030933
-   },
-   "phone": "881,303,778",
-   "email": "wroclaw.swid@sprzedaz.playmobile.pl",
    "website": "https://www.play.pl",
    "discounts": [
     {
@@ -36582,384 +36582,6 @@
    "since": "2018-01-11"
   },
   {
-   "id": "11254327",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402254",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Grabiszyńska 187",
-    "postalCode": "53-234",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.09775,
-    "lng": 16.99279
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11254328",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402255",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Jedności Narodowej 156",
-    "postalCode": "50-303",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.12622,
-    "lng": 17.04717
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11254329",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402256",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Lotnicza 11",
-    "postalCode": "54-154",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.12801,
-    "lng": 16.97709
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11254330",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402257",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Pasteura 20",
-    "postalCode": "50-367",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.1143,
-    "lng": 17.07093
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11255411",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1403338",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Kiełczowska 76",
-    "postalCode": "51-354",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.14552,
-    "lng": 17.1393
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11254404",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1402331",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Muchoborska 9",
-    "postalCode": "54-424",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.109,
-    "lng": 16.97048
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
    "id": "11254670",
    "entityId": "310231",
    "name": "ORLEN - Wrocław",
@@ -37297,69 +36919,6 @@
    "location": {
     "lat": 51.09493,
     "lng": 17.05783
-   },
-   "phone": "801167536",
-   "email": null,
-   "website": "https://www.orlen.pl",
-   "discounts": [
-    {
-     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "20% zniżki na myjnię",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    },
-    {
-     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
-     "from": "2018-01-12",
-     "to": null,
-     "kind": "other",
-     "value": null
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2018-01-11"
-  },
-  {
-   "id": "11255197",
-   "entityId": "310231",
-   "name": "ORLEN - Wrocław",
-   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
-   "logoId": "1403124",
-   "categories": [
-    {
-     "name": "Transport",
-     "subcategories": [
-      "Stacje paliw"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Żmigrodzka 145",
-    "postalCode": "51-130",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.14936,
-    "lng": 17.02983
    },
    "phone": "801167536",
    "email": null,
@@ -37864,6 +37423,447 @@
    "location": {
     "lat": 51.15767,
     "lng": 16.92229
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254327",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402254",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Grabiszyńska 187",
+    "postalCode": "53-234",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.09775,
+    "lng": 16.99279
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254328",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402255",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Jedności Narodowej 156",
+    "postalCode": "50-303",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.12622,
+    "lng": 17.04717
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254329",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402256",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Lotnicza 11",
+    "postalCode": "54-154",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.12801,
+    "lng": 16.97709
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254330",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402257",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Pasteura 20",
+    "postalCode": "50-367",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.1143,
+    "lng": 17.07093
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11255411",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1403338",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Kiełczowska 76",
+    "postalCode": "51-354",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.14552,
+    "lng": 17.1393
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11254404",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1402331",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Muchoborska 9",
+    "postalCode": "54-424",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.109,
+    "lng": 16.97048
+   },
+   "phone": "801167536",
+   "email": null,
+   "website": "https://www.orlen.pl",
+   "discounts": [
+    {
+     "text": "20% zniżki na wszystkie produkty z oferty Stop Cafe",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 10 groszy / 1 litr paliwa VERVA (98 lub ON)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "20% zniżki na myjnię",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    },
+    {
+     "text": "rabat 8 groszy / 1 litr paliwa standard (Efecta95, Efecta Diesel, LPG)",
+     "from": "2018-01-12",
+     "to": null,
+     "kind": "other",
+     "value": null
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2018-01-11"
+  },
+  {
+   "id": "11255197",
+   "entityId": "310231",
+   "name": "ORLEN - Wrocław",
+   "entityName": "Polski Koncern Naftowy ORLEN Spółka Akcyjna",
+   "logoId": "1403124",
+   "categories": [
+    {
+     "name": "Transport",
+     "subcategories": [
+      "Stacje paliw"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Żmigrodzka 145",
+    "postalCode": "51-130",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.14936,
+    "lng": 17.02983
    },
    "phone": "801167536",
    "email": null,
@@ -45199,132 +45199,6 @@
    "since": "2017-07-31"
   },
   {
-   "id": "11325170",
-   "entityId": "321045",
-   "name": "Stokrotka Sp. Z o.o.",
-   "entityName": "Stokrotka Sp. Z o.o.",
-   "logoId": "1468130",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Jackowskiego 57",
-    "postalCode": "51-665",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.10413,
-    "lng": 17.11129
-   },
-   "phone": "81 888 92 00",
-   "email": "STOKROTKA@STOKROTKA.PL",
-   "website": "https://www.stokrotka.pl",
-   "discounts": [
-    {
-     "text": "Uczestnicy Programu lojalnościowego Nasza Stokrotka\r posiadający Kartę Dużej Rodziny uprawnieni sią do przypisania numeru Karty\r Dużej Rodziny do aplikacji Nasza Stokrotka. Poprawnie wprowadzony i\r zweryfikowany numer Karty Dużej Rodziny w aplikacji uprawnia do uzyskania\r następujących zniżek: Zniżka 10% na świeże owoce i warzywa. Zniżka 10% na\r chleby i bułki. Zniżka 10% na mleka w proszku i odżywki dla dzieci. Zniżka 10%\r na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory owocowe i\r warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).** Zniżki\r nie łączą się z innymi promocjami ani obniżkami cen. Jeśli na dany produkt\r przysługuje więcej niż jeden rabat, stosuje się wyłącznie rabat najbardziej\r korzystny dla Klienta. Przykładowo: jeśli produkt jest w cenie regularnej,\r Klient z Kartą Dużej Rodziny (KDR) otrzymuje rabat 10%. Jeśli produkt jest\r objęty promocją wyższą niż 10%, zastosowanie ma cena promocyjna (rabat KDR nie\r jest naliczany). Jeśli natomiast promocja jest niższa niż 10%, zastosowanie ma\r rabat KDR jako bardziej korzystny.*** Stokrotka zastrzega sobie możliwość\r wprowadzenia okresowych dodatkowych promocji dla posiadaczy Karty Dużej Rodziny\r na inne grupy towarowe lub produkty. Informacje oraz szczegóły tych promocji\r będą każdorazowo publikowane przez Stokrotkę na stronie stokrotka.pl/kdr.****\r Szczegóły dotyczące przypisania numeru Karty Dużej Rodziny do aplikacji i\r korzystania z oferowanych zniżek określone są w regulaminie dostępnym na\r stronie stokrotka.pl/kdr.",
-     "from": "2026-05-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2026-04-30"
-  },
-  {
-   "id": "11325174",
-   "entityId": "321045",
-   "name": "Stokrotka Sp. Z o.o.",
-   "entityName": "Stokrotka Sp. Z o.o.",
-   "logoId": "1468134",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Sielska 3",
-    "postalCode": "54-144",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.13991,
-    "lng": 16.96201
-   },
-   "phone": "81 888 92 00",
-   "email": "STOKROTKA@STOKROTKA.PL",
-   "website": "https://www.stokrotka.pl",
-   "discounts": [
-    {
-     "text": "Uczestnicy Programu lojalnościowego Nasza Stokrotka\r posiadający Kartę Dużej Rodziny uprawnieni sią do przypisania numeru Karty\r Dużej Rodziny do aplikacji Nasza Stokrotka. Poprawnie wprowadzony i\r zweryfikowany numer Karty Dużej Rodziny w aplikacji uprawnia do uzyskania\r następujących zniżek: Zniżka 10% na świeże owoce i warzywa. Zniżka 10% na\r chleby i bułki. Zniżka 10% na mleka w proszku i odżywki dla dzieci. Zniżka 10%\r na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory owocowe i\r warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).** Zniżki\r nie łączą się z innymi promocjami ani obniżkami cen. Jeśli na dany produkt\r przysługuje więcej niż jeden rabat, stosuje się wyłącznie rabat najbardziej\r korzystny dla Klienta. Przykładowo: jeśli produkt jest w cenie regularnej,\r Klient z Kartą Dużej Rodziny (KDR) otrzymuje rabat 10%. Jeśli produkt jest\r objęty promocją wyższą niż 10%, zastosowanie ma cena promocyjna (rabat KDR nie\r jest naliczany). Jeśli natomiast promocja jest niższa niż 10%, zastosowanie ma\r rabat KDR jako bardziej korzystny.*** Stokrotka zastrzega sobie możliwość\r wprowadzenia okresowych dodatkowych promocji dla posiadaczy Karty Dużej Rodziny\r na inne grupy towarowe lub produkty. Informacje oraz szczegóły tych promocji\r będą każdorazowo publikowane przez Stokrotkę na stronie stokrotka.pl/kdr.****\r Szczegóły dotyczące przypisania numeru Karty Dużej Rodziny do aplikacji i\r korzystania z oferowanych zniżek określone są w regulaminie dostępnym na\r stronie stokrotka.pl/kdr.",
-     "from": "2026-05-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2026-04-30"
-  },
-  {
-   "id": "11327834",
-   "entityId": "321045",
-   "name": "Stokrotka Sp. Z o.o.",
-   "entityName": "Stokrotka Sp. Z o.o.",
-   "logoId": "1470731",
-   "categories": [
-    {
-     "name": "Żywność",
-     "subcategories": [
-      "Sklepy"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Maślicka 216",
-    "postalCode": "54-104",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.15777,
-    "lng": 16.92103
-   },
-   "phone": "81 8889200",
-   "email": "STOKROTKA@STOKROTKA.PL",
-   "website": "https://www.stokrotka.pl",
-   "discounts": [
-    {
-     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
-     "from": "2026-05-01",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 10
-   },
-   "since": "2026-04-30"
-  },
-  {
    "id": "11327945",
    "entityId": "321045",
    "name": "Stokrotka Sp. Z o.o.",
@@ -46145,6 +46019,132 @@
    "location": {
     "lat": 51.14607,
     "lng": 17.13552
+   },
+   "phone": "81 8889200",
+   "email": "STOKROTKA@STOKROTKA.PL",
+   "website": "https://www.stokrotka.pl",
+   "discounts": [
+    {
+     "text": "Uczestnicy Programu\r lojalnościowego Nasza Stokrotka posiadający Kartę Dużej Rodziny uprawnieni sią\r do przypisania numeru Karty Dużej Rodziny do aplikacji Nasza Stokrotka.\r Poprawnie wprowadzony i zweryfikowany numer Karty Dużej Rodziny w aplikacji\r uprawnia do uzyskania następujących zniżek: Zniżka 10% na świeże owoce i\r warzywa. Zniżka 10% na chleby i bułki. Zniżka 10% na mleka w proszku i odżywki\r dla dzieci. Zniżka 10% na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory\r owocowe i warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.\n*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).\n**Zniżki łączą się z częścią\r innych promocji w tym z ofertami i kuponami jednorazowymi dostępnymi wyłącznie\r dla posiadaczy aplikacji Nasza Stokrotka, szczegóły łączenia się zniżek\r określone są w regulaminie dostępnym na stronie internetowej Stokrotka.\n*** Szczegóły dotyczące\r przypisania numeru Karty Dużej Rodziny do aplikacji i korzystania z oferowanych\r zniżek określone są w regulaminie dostępnym na stronie internetowej Stokrotka.",
+     "from": "2026-05-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-04-30"
+  },
+  {
+   "id": "11325170",
+   "entityId": "321045",
+   "name": "Stokrotka Sp. Z o.o.",
+   "entityName": "Stokrotka Sp. Z o.o.",
+   "logoId": "1468130",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Jackowskiego 57",
+    "postalCode": "51-665",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.10413,
+    "lng": 17.11129
+   },
+   "phone": "81 888 92 00",
+   "email": "STOKROTKA@STOKROTKA.PL",
+   "website": "https://www.stokrotka.pl",
+   "discounts": [
+    {
+     "text": "Uczestnicy Programu lojalnościowego Nasza Stokrotka\r posiadający Kartę Dużej Rodziny uprawnieni sią do przypisania numeru Karty\r Dużej Rodziny do aplikacji Nasza Stokrotka. Poprawnie wprowadzony i\r zweryfikowany numer Karty Dużej Rodziny w aplikacji uprawnia do uzyskania\r następujących zniżek: Zniżka 10% na świeże owoce i warzywa. Zniżka 10% na\r chleby i bułki. Zniżka 10% na mleka w proszku i odżywki dla dzieci. Zniżka 10%\r na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory owocowe i\r warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).** Zniżki\r nie łączą się z innymi promocjami ani obniżkami cen. Jeśli na dany produkt\r przysługuje więcej niż jeden rabat, stosuje się wyłącznie rabat najbardziej\r korzystny dla Klienta. Przykładowo: jeśli produkt jest w cenie regularnej,\r Klient z Kartą Dużej Rodziny (KDR) otrzymuje rabat 10%. Jeśli produkt jest\r objęty promocją wyższą niż 10%, zastosowanie ma cena promocyjna (rabat KDR nie\r jest naliczany). Jeśli natomiast promocja jest niższa niż 10%, zastosowanie ma\r rabat KDR jako bardziej korzystny.*** Stokrotka zastrzega sobie możliwość\r wprowadzenia okresowych dodatkowych promocji dla posiadaczy Karty Dużej Rodziny\r na inne grupy towarowe lub produkty. Informacje oraz szczegóły tych promocji\r będą każdorazowo publikowane przez Stokrotkę na stronie stokrotka.pl/kdr.****\r Szczegóły dotyczące przypisania numeru Karty Dużej Rodziny do aplikacji i\r korzystania z oferowanych zniżek określone są w regulaminie dostępnym na\r stronie stokrotka.pl/kdr.",
+     "from": "2026-05-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-04-30"
+  },
+  {
+   "id": "11325174",
+   "entityId": "321045",
+   "name": "Stokrotka Sp. Z o.o.",
+   "entityName": "Stokrotka Sp. Z o.o.",
+   "logoId": "1468134",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Sielska 3",
+    "postalCode": "54-144",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.13991,
+    "lng": 16.96201
+   },
+   "phone": "81 888 92 00",
+   "email": "STOKROTKA@STOKROTKA.PL",
+   "website": "https://www.stokrotka.pl",
+   "discounts": [
+    {
+     "text": "Uczestnicy Programu lojalnościowego Nasza Stokrotka\r posiadający Kartę Dużej Rodziny uprawnieni sią do przypisania numeru Karty\r Dużej Rodziny do aplikacji Nasza Stokrotka. Poprawnie wprowadzony i\r zweryfikowany numer Karty Dużej Rodziny w aplikacji uprawnia do uzyskania\r następujących zniżek: Zniżka 10% na świeże owoce i warzywa. Zniżka 10% na\r chleby i bułki. Zniżka 10% na mleka w proszku i odżywki dla dzieci. Zniżka 10%\r na kaszki i kleiki dla dzieci. Zniżka 10% na przetwory owocowe i\r warzywno-mięsne dla dzieci. Zniżka 10% na pieluchy.*Ze zniżki 10% na mleka w\r proszku i odżywki dla dzieci wyłączone są preparaty do początkowego żywienia\r niemowląt w rozumieniu art. 3 pkt 27 ustawy z dnia 25 sierpnia 2006 r. o\r bezpieczeństwie żywności i żywienia (Dz.U. z 2023r. poz. 588 ze zm.).** Zniżki\r nie łączą się z innymi promocjami ani obniżkami cen. Jeśli na dany produkt\r przysługuje więcej niż jeden rabat, stosuje się wyłącznie rabat najbardziej\r korzystny dla Klienta. Przykładowo: jeśli produkt jest w cenie regularnej,\r Klient z Kartą Dużej Rodziny (KDR) otrzymuje rabat 10%. Jeśli produkt jest\r objęty promocją wyższą niż 10%, zastosowanie ma cena promocyjna (rabat KDR nie\r jest naliczany). Jeśli natomiast promocja jest niższa niż 10%, zastosowanie ma\r rabat KDR jako bardziej korzystny.*** Stokrotka zastrzega sobie możliwość\r wprowadzenia okresowych dodatkowych promocji dla posiadaczy Karty Dużej Rodziny\r na inne grupy towarowe lub produkty. Informacje oraz szczegóły tych promocji\r będą każdorazowo publikowane przez Stokrotkę na stronie stokrotka.pl/kdr.****\r Szczegóły dotyczące przypisania numeru Karty Dużej Rodziny do aplikacji i\r korzystania z oferowanych zniżek określone są w regulaminie dostępnym na\r stronie stokrotka.pl/kdr.",
+     "from": "2026-05-01",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 10
+   },
+   "since": "2026-04-30"
+  },
+  {
+   "id": "11327834",
+   "entityId": "321045",
+   "name": "Stokrotka Sp. Z o.o.",
+   "entityName": "Stokrotka Sp. Z o.o.",
+   "logoId": "1470731",
+   "categories": [
+    {
+     "name": "Żywność",
+     "subcategories": [
+      "Sklepy"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Maślicka 216",
+    "postalCode": "54-104",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.15777,
+    "lng": 16.92103
    },
    "phone": "81 8889200",
    "email": "STOKROTKA@STOKROTKA.PL",
@@ -49921,148 +49921,6 @@
    "since": "2022-03-14"
   },
   {
-   "id": "11300293",
-   "entityId": "317729",
-   "name": "Vision Express",
-   "entityName": "Vision Express Sp Sp z o o",
-   "logoId": "1445281",
-   "categories": [
-    {
-     "name": "Zdrowie",
-     "subcategories": [
-      "Usługi medyczne",
-      "Wyroby medyczne"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Pl. Grunwaldzki 22",
-    "postalCode": "50-384",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.11182,
-    "lng": 17.05997
-   },
-   "phone": "71324 10 78",
-   "email": "BOK@VISIONEXPRESS.PL",
-   "website": "https://www.visionexpress.pl",
-   "discounts": [
-    {
-     "text": "badanie wzroku w cenie 29 zł bez konieczności zakupu (korekcja bez konieczności zakupu)",
-     "from": "2025-02-28",
-     "to": null,
-     "kind": "price",
-     "value": 29
-    },
-    {
-     "text": "10% zniżki na soczewki marki iWear",
-     "from": "2025-02-28",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    },
-    {
-     "text": "*zniżka nie łączy się z innymi promocjami i upustami Partnera, dostępna jest po okazaniu ważnej karty KDR i dokumentu potwierdzającego tożsamość",
-     "from": "2025-02-28",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "25% zniżki na kompletną parę okularów",
-     "from": "2025-02-28",
-     "to": null,
-     "kind": "percent",
-     "value": 25
-    },
-    {
-     "text": "10% zniżki na okulary przeciwsłoneczne",
-     "from": "2025-02-28",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 25
-   },
-   "since": "2025-02-27"
-  },
-  {
-   "id": "11300319",
-   "entityId": "317729",
-   "name": "Vision Express",
-   "entityName": "Vision Express Sp Sp z o o",
-   "logoId": "1445307",
-   "categories": [
-    {
-     "name": "Zdrowie",
-     "subcategories": [
-      "Usługi medyczne",
-      "Wyroby medyczne"
-     ]
-    }
-   ],
-   "address": {
-    "street": "Paprotna 7",
-    "postalCode": "51-117",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.15267,
-    "lng": 17.02766
-   },
-   "phone": "71330 49 61",
-   "email": "BOK@VISIONEXPRESS.PL",
-   "website": "https://www.visionexpress.pl",
-   "discounts": [
-    {
-     "text": "badanie wzroku w cenie 29 zł bez konieczności zakupu (korekcja bez konieczności zakupu)",
-     "from": "2025-02-28",
-     "to": null,
-     "kind": "price",
-     "value": 29
-    },
-    {
-     "text": "10% zniżki na soczewki marki iWear",
-     "from": "2025-02-28",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    },
-    {
-     "text": "*zniżka nie łączy się z innymi promocjami i upustami Partnera, dostępna jest po okazaniu ważnej karty KDR i dokumentu potwierdzającego tożsamość",
-     "from": "2025-02-28",
-     "to": null,
-     "kind": "other",
-     "value": null
-    },
-    {
-     "text": "25% zniżki na kompletną parę okularów",
-     "from": "2025-02-28",
-     "to": null,
-     "kind": "percent",
-     "value": 25
-    },
-    {
-     "text": "10% zniżki na okulary przeciwsłoneczne",
-     "from": "2025-02-28",
-     "to": null,
-     "kind": "percent",
-     "value": 10
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 25
-   },
-   "since": "2025-02-27"
-  },
-  {
    "id": "11300387",
    "entityId": "317729",
    "name": "Vision Express",
@@ -50443,6 +50301,148 @@
     "lng": 16.99099
    },
    "phone": "71338 52 29",
+   "email": "BOK@VISIONEXPRESS.PL",
+   "website": "https://www.visionexpress.pl",
+   "discounts": [
+    {
+     "text": "badanie wzroku w cenie 29 zł bez konieczności zakupu (korekcja bez konieczności zakupu)",
+     "from": "2025-02-28",
+     "to": null,
+     "kind": "price",
+     "value": 29
+    },
+    {
+     "text": "10% zniżki na soczewki marki iWear",
+     "from": "2025-02-28",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    },
+    {
+     "text": "*zniżka nie łączy się z innymi promocjami i upustami Partnera, dostępna jest po okazaniu ważnej karty KDR i dokumentu potwierdzającego tożsamość",
+     "from": "2025-02-28",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "25% zniżki na kompletną parę okularów",
+     "from": "2025-02-28",
+     "to": null,
+     "kind": "percent",
+     "value": 25
+    },
+    {
+     "text": "10% zniżki na okulary przeciwsłoneczne",
+     "from": "2025-02-28",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 25
+   },
+   "since": "2025-02-27"
+  },
+  {
+   "id": "11300293",
+   "entityId": "317729",
+   "name": "Vision Express",
+   "entityName": "Vision Express Sp Sp z o o",
+   "logoId": "1445281",
+   "categories": [
+    {
+     "name": "Zdrowie",
+     "subcategories": [
+      "Usługi medyczne",
+      "Wyroby medyczne"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Pl. Grunwaldzki 22",
+    "postalCode": "50-384",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.11182,
+    "lng": 17.05997
+   },
+   "phone": "71324 10 78",
+   "email": "BOK@VISIONEXPRESS.PL",
+   "website": "https://www.visionexpress.pl",
+   "discounts": [
+    {
+     "text": "badanie wzroku w cenie 29 zł bez konieczności zakupu (korekcja bez konieczności zakupu)",
+     "from": "2025-02-28",
+     "to": null,
+     "kind": "price",
+     "value": 29
+    },
+    {
+     "text": "10% zniżki na soczewki marki iWear",
+     "from": "2025-02-28",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    },
+    {
+     "text": "*zniżka nie łączy się z innymi promocjami i upustami Partnera, dostępna jest po okazaniu ważnej karty KDR i dokumentu potwierdzającego tożsamość",
+     "from": "2025-02-28",
+     "to": null,
+     "kind": "other",
+     "value": null
+    },
+    {
+     "text": "25% zniżki na kompletną parę okularów",
+     "from": "2025-02-28",
+     "to": null,
+     "kind": "percent",
+     "value": 25
+    },
+    {
+     "text": "10% zniżki na okulary przeciwsłoneczne",
+     "from": "2025-02-28",
+     "to": null,
+     "kind": "percent",
+     "value": 10
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 25
+   },
+   "since": "2025-02-27"
+  },
+  {
+   "id": "11300319",
+   "entityId": "317729",
+   "name": "Vision Express",
+   "entityName": "Vision Express Sp Sp z o o",
+   "logoId": "1445307",
+   "categories": [
+    {
+     "name": "Zdrowie",
+     "subcategories": [
+      "Usługi medyczne",
+      "Wyroby medyczne"
+     ]
+    }
+   ],
+   "address": {
+    "street": "Paprotna 7",
+    "postalCode": "51-117",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.15267,
+    "lng": 17.02766
+   },
+   "phone": "71330 49 61",
    "email": "BOK@VISIONEXPRESS.PL",
    "website": "https://www.visionexpress.pl",
    "discounts": [
@@ -53794,48 +53794,6 @@
    "since": "2014-10-01"
   },
   {
-   "id": "11348691",
-   "entityId": "322557",
-   "name": "Oddział Wrocławskiego Centrum Psychoterapii - Emotkovo",
-   "entityName": "Wrocławskie Centrum Psychoterapii Maja Stefaniec-Muchorowska",
-   "logoId": "1489843",
-   "categories": [
-    {
-     "name": "Zdrowie",
-     "subcategories": [
-      "Usługi medyczne"
-     ]
-    }
-   ],
-   "address": {
-    "street": "ks. Czesława Klimasa 37b/6",
-    "postalCode": "50-515",
-    "city": "Wrocław",
-    "district": "Wrocław"
-   },
-   "location": {
-    "lat": 51.080025,
-    "lng": 17.063155
-   },
-   "phone": "730 730 103",
-   "email": "emotkovozapisy@gmail.com",
-   "website": "https://emotkovo.pl/",
-   "discounts": [
-    {
-     "text": "20% rabatu na konsultacje psychologiczne/ psychoterapeutyczne dzieci",
-     "from": "2026-10-27",
-     "to": null,
-     "kind": "percent",
-     "value": 20
-    }
-   ],
-   "bestDiscount": {
-    "kind": "percent",
-    "value": 20
-   },
-   "since": "2026-10-26"
-  },
-  {
    "id": "11348692",
    "entityId": "322557",
    "name": "Oddział Wrocławskiego Centrum Psychoterapii - Emotkovo",
@@ -53858,6 +53816,48 @@
    "location": {
     "lat": 51.073345,
     "lng": 17.038102
+   },
+   "phone": "730 730 103",
+   "email": "emotkovozapisy@gmail.com",
+   "website": "https://emotkovo.pl/",
+   "discounts": [
+    {
+     "text": "20% rabatu na konsultacje psychologiczne/ psychoterapeutyczne dzieci",
+     "from": "2026-10-27",
+     "to": null,
+     "kind": "percent",
+     "value": 20
+    }
+   ],
+   "bestDiscount": {
+    "kind": "percent",
+    "value": 20
+   },
+   "since": "2026-10-26"
+  },
+  {
+   "id": "11348691",
+   "entityId": "322557",
+   "name": "Oddział Wrocławskiego Centrum Psychoterapii - Emotkovo",
+   "entityName": "Wrocławskie Centrum Psychoterapii Maja Stefaniec-Muchorowska",
+   "logoId": "1489843",
+   "categories": [
+    {
+     "name": "Zdrowie",
+     "subcategories": [
+      "Usługi medyczne"
+     ]
+    }
+   ],
+   "address": {
+    "street": "ks. Czesława Klimasa 37b/6",
+    "postalCode": "50-515",
+    "city": "Wrocław",
+    "district": "Wrocław"
+   },
+   "location": {
+    "lat": 51.080025,
+    "lng": 17.063155
    },
    "phone": "730 730 103",
    "email": "emotkovozapisy@gmail.com",
